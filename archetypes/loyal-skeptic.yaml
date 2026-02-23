@@ -1,0 +1,34 @@
+persona_id: "phantom-loyal-skeptic-001"
+archetype: "loyal_skeptic"
+description: "Loves your product but questions every decision you make"
+
+demographics:
+  age_range: "30-45"
+  tech_comfort: 0.8
+  patience_level: 0.5
+  price_sensitivity: 0.4
+
+memory:
+  capacity: 50
+  decay_rate: 0.05
+  negative_memory_weight: 2.5
+  positive_memory_weight: 1.0
+
+emotional_state:
+  trust: 0.7
+  satisfaction: 0.75
+  engagement: 0.8
+  frustration: 0.1
+  boredom: 0.05
+
+behavior_triggers:
+  churn_threshold: {trust: 0.2, satisfaction: 0.3}
+  complaint_threshold: {frustration: 0.6}
+  advocacy_threshold: {trust: 0.9, satisfaction: 0.85}
+  boredom_threshold: {boredom: 0.8}
+  question_threshold: {trust: 0.5}
+
+behavioral_notes:
+  - "Will publicly question decisions but defends brand against outsiders"
+  - "Needs rationale for changes, not just announcements"
+  - "High engagement means high expectations"

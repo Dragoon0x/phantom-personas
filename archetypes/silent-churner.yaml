@@ -1,0 +1,33 @@
+persona_id: "phantom-silent-churner-001"
+archetype: "silent_churner"
+description: "Never complains. Never gives feedback. Just disappears one day."
+
+demographics:
+  age_range: "25-55"
+  tech_comfort: 0.6
+  patience_level: 0.7
+  price_sensitivity: 0.5
+
+memory:
+  capacity: 30
+  decay_rate: 0.08
+  negative_memory_weight: 2.0
+  positive_memory_weight: 0.8
+
+emotional_state:
+  trust: 0.5
+  satisfaction: 0.6
+  engagement: 0.4
+  frustration: 0.15
+  boredom: 0.2
+
+behavior_triggers:
+  churn_threshold: {trust: 0.35, satisfaction: 0.4}
+  complaint_threshold: {frustration: 0.95}  # Almost never complains
+  advocacy_threshold: {trust: 0.95, satisfaction: 0.95}  # Almost never advocates
+  boredom_threshold: {boredom: 0.6}
+
+behavioral_notes:
+  - "Disengages gradually, not suddenly"
+  - "Friction in UX causes silent drop-off, not tickets"
+  - "Most dangerous persona because you get no warning signals"

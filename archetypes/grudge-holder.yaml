@@ -1,0 +1,33 @@
+persona_id: "phantom-grudge-holder-001"
+archetype: "grudge_holder"
+description: "One bad experience colors every future interaction"
+
+demographics:
+  age_range: "30-50"
+  tech_comfort: 0.7
+  patience_level: 0.3
+  price_sensitivity: 0.5
+
+memory:
+  capacity: 50
+  decay_rate: 0.02          # Very slow decay - remembers everything
+  negative_memory_weight: 3.0  # Highest negative weight
+  positive_memory_weight: 0.7
+
+emotional_state:
+  trust: 0.6
+  satisfaction: 0.7
+  engagement: 0.5
+  frustration: 0.2
+  boredom: 0.1
+
+behavior_triggers:
+  churn_threshold: {trust: 0.2, satisfaction: 0.3}
+  complaint_threshold: {frustration: 0.5}  # Low threshold - voices displeasure
+  advocacy_threshold: {trust: 0.95, satisfaction: 0.95}
+  boredom_threshold: {boredom: 0.85}
+
+behavioral_notes:
+  - "References past negative experiences in unrelated contexts"
+  - "Requires exceptional recovery experiences to rebuild trust"
+  - "Will mention bad experience to others even years later"
